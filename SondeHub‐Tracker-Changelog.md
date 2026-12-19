@@ -13,6 +13,7 @@ For the most part things should act and feel the same, however there will be a f
 * **PRO** Recovery tab has been removed. Recoveries are now done via clicking the "Found" button on the balloon information panel (near plots, share and skew-t buttons). This will take you to the dedicated found page
 * **PRO** Show Horizon Rings option returns. Horizon rings are now shown on all radiosondes
 * **AMATEUR** Additional North American weather overlays
+* **PRO** Recovery leader board has been removed. This caused some antisocial behavior that was not representative of the community.
 * Handle wrapping over the anti-meridian better
 * Smoother scrolling (note that if you used a pinching gesture, this might result in a slow zooming feeling, try instead using two finger scrolling gesture instead)
 
