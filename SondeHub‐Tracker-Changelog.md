@@ -4,16 +4,6 @@ The [commit history](https://github.com/projecthorus/sondehub-tracker/commits/ma
 
 If you encounter issues with the tracker, please either [raise an issue](https://github.com/projecthorus/sondehub-tracker/issues) on this repository (preferred), or contact us at support@sondehub.org.
 
-### 2026-03-25 - 'Live' Recovery Updates
-* Radiosonde recovery reports now update on the map as soon as they are submitted. Note that reports from radiosondy.info will take longer to appear, as these are only periodically requested.
-* Updates to the recovery reporting tab, including a link to the new sondehub.org/found recovery reporting page, and a link to some guidance on the use of the 'Planned recovery' option.
-
-### 2026-02-07 - Horizon Rings Changes
-* Horizon Rings are now only displayed for the currently selected radiosonde (last clicked, either on the map, or on the list).
-* The "Show Horizon Rings" option has been removed from the settings tab.
-
-We made these changes because the map was getting far too cluttered with horizon rings enabled and we figured that having the one sonde's horizon rings show up would probably be fine... let us know what you think!
-
 ### 2026-12-19 - Migration to SondeHub-Unified-Tracker
 We have merged the code bases for SondeHub Pro and SondeHub Amateur. This means that if we fix a bug or introduce a feature we often need to update both. Over time they've drifted apart making changes harder to make across both. 
 
@@ -25,6 +15,16 @@ For the most part things should act and feel the same, however there will be a f
 * **AMATEUR** Additional North American weather overlays
 * Handle wrapping over the anti-meridian better
 * Smoother scrolling (note that if you used a pinching gesture, this might result in a slow zooming feeling, try instead using two finger scrolling gesture instead)
+
+### 2026-03-25 - 'Live' Recovery Updates
+* Radiosonde recovery reports now update on the map as soon as they are submitted. Note that reports from radiosondy.info will take longer to appear, as these are only periodically requested.
+* Updates to the recovery reporting tab, including a link to the new sondehub.org/found recovery reporting page, and a link to some guidance on the use of the 'Planned recovery' option.
+
+### 2026-02-07 - Horizon Rings Changes
+* Horizon Rings are now only displayed for the currently selected radiosonde (last clicked, either on the map, or on the list).
+* The "Show Horizon Rings" option has been removed from the settings tab.
+
+We made these changes because the map was getting far too cluttered with horizon rings enabled and we figured that having the one sonde's horizon rings show up would probably be fine... let us know what you think!
 
 ### 2023-08-23 - Major Behavioural Change - Frustum Culling 
 This is a fairly major change which helps reduce the cost of operating SondeHub, and also helps improve client performance.
