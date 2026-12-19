@@ -10,11 +10,11 @@ We have merged the code bases for SondeHub Pro and SondeHub Amateur. This means 
 For the most part things should act and feel the same, however there will be a few differences:
 
 * **PRO** Skew-T tab has been removed and replaced with our dedicated skew-t page via the Skew-T button in the sonde list
-* **PRO** Recovery tab has been removed. Recoveries are now done via clicking the "Found" button on the balloon information panel (near plots, share and skew-t buttons). This will take you to the dedicated found page
-* **PRO** Show Horizon Rings option returns. Horizon rings are now shown on all radiosondes
-* **AMATEUR** Additional North American weather overlays
-* **PRO** Recovery leader board has been removed. This caused some antisocial behavior that was not representative of the community. See also [radiosonde recovery ettiquete](https://github.com/projecthorus/sondehub-unified-tracker/wiki/Radiosonde-Hunting-Etiquette)
-* Handle wrapping over the anti-meridian better
+* **PRO** Recovery tab has been removed. Recoveries are now done via clicking the "Found" button on the balloon information panel (near plots, share and skew-t buttons). This will take you to the [dedicated found page](https://sondehub.org/found/).
+* **PRO** Show Horizon Rings option returns. Horizon rings are now shown on all radiosondes.
+* **AMATEUR** Additional North American weather overlays.
+* **PRO** Recovery leader board has been removed. This caused some antisocial behavior that was not representative of the community. See also [Radiosonde Recovery Etiquette](https://github.com/projecthorus/sondehub-unified-tracker/wiki/Radiosonde-Hunting-Etiquette)
+* Handle wrapping over the anti-meridian better (important for floating balloons).
 * Smoother scrolling (note that if you used a pinching gesture, this might result in a slow zooming feeling, try instead using two finger scrolling gesture instead)
 
 ### 2026-03-25 - 'Live' Recovery Updates
