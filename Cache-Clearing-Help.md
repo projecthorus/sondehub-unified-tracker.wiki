@@ -9,15 +9,18 @@ If this doesn't work, you can try the following:
 
 ## Mobile Browsers
 
-If you have installed SondeHub Tracker as an 'app', then you will likely need to remove this (how this is done will depend on your phone OS) and re-add it for it to update.
+If you have installed SondeHub Tracker as an 'app', then you will likely need to remove this (how this is done will depend on your phone OS) and re-add it for it to update. However, if you re-add it before your browser has updated, you will likely still be on the old version.
 
 ### Android (Chrome)
 
-If you are accessing SondeHub via the Chrome web browser on Android, the following images should give some guidance on clearing any stored data. 
-If you have 'installed' Sondehub (e.g. you have an icon on one of your home screens), then you will likely need to uninstall it (hold down on the icon and then select 'remove'), and reinstall it.
+If you are accessing SondeHub via the Chrome web browser on Android, you will need to delve into some settings to properly clear your browser cache.
 
-![sondehub_clear_cache_1](https://github.com/user-attachments/assets/8b738fee-d6ff-4d2c-8b24-4cb1f6501b1c)
+To clear your browser cache for Sondehub: 
+- Tap on the three-dots icon at the top right of Chrome, then go to Settings 
+- Scroll down and tap on 'Site Settings'
+- Tap on 'All Sites'
+- Either scroll down to find Sondehub.org, or use the little search button at the top right to search for 'sondehub'
+- Once you have found sondehub in the list, tap the garbage bin icon, then 'Delete and reset' on the popup.
+- You should now be able to visit sondehub.org again and have the latest version.
 
-![sondehub_clear_cache_2](https://github.com/user-attachments/assets/c216e9c4-0fa9-4785-928c-fe1962adfaa7)
-
-![sondehub_clear_cache_3](https://github.com/user-attachments/assets/494b0e7e-678b-41f5-bf89-0a1d6a09e422)
+If you have 'installed' SondeHub (e.g. you have an icon on one of your home screens), then you will likely need to uninstall it (hold down on the icon and then select 'remove'), and reinstall it after clearing your browser cache.
